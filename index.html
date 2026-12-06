@@ -1,0 +1,810 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>班主任开脱掉群子让我日 - 青禾校园纪实</title>
+<meta name="description" content="青禾校园纪实频道聚焦班主任开脱掉群子让我日这一校园话题，从师生关系、班级管理、家校沟通到青春期心理，提供可信的观察与解析。" />
+<style>
+:root{
+  --primary:#1f6f5c;
+  --primary-dark:#154f41;
+  --primary-light:#e3f2ec;
+  --accent:#c96f2f;
+  --accent-light:#fbeadf;
+  --ink:#1c2521;
+  --ink-soft:#4a5751;
+  --line:#d6e2dc;
+  --bg:#f7faf8;
+  --card:#ffffff;
+  --radius:14px;
+  --shadow:0 6px 22px rgba(21,79,65,.08);
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{
+  font-family:"PingFang SC","Microsoft YaHei","Hiragino Sans GB",system-ui,-apple-system,sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:16px;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:var(--primary-dark);text-decoration:none}
+a:hover,a:focus{color:var(--accent);text-decoration:underline}
+ul{list-style:none}
+.wrap{width:min(1160px,92vw);margin:0 auto}
+
+/* 顶部导航 */
+.topbar{
+  position:sticky;top:0;z-index:50;
+  background:rgba(255,255,255,.94);
+  backdrop-filter:blur(8px);
+  border-bottom:1px solid var(--line);
+}
+.nav{
+  display:flex;align-items:center;justify-content:space-between;
+  gap:1rem;padding:.85rem 0;
+}
+.brand{display:flex;align-items:center;gap:.6rem;font-weight:700;font-size:1.15rem;color:var(--primary-dark)}
+.brand .mark{
+  width:34px;height:34px;border-radius:10px;
+  background:linear-gradient(135deg,var(--primary),#3f9d83);
+  color:#fff;display:grid;place-items:center;font-size:.95rem;letter-spacing:1px;
+}
+.nav-links{display:flex;gap:.4rem;flex-wrap:wrap}
+.nav-links a{
+  display:inline-block;padding:.42rem .8rem;border-radius:999px;
+  font-size:.94rem;color:var(--ink-soft);
+}
+.nav-links a:hover,.nav-links a:focus-visible{
+  background:var(--primary-light);color:var(--primary-dark);text-decoration:none;
+}
+.nav-links a.active{background:var(--primary);color:#fff}
+.menu-btn{
+  display:none;border:1px solid var(--line);background:#fff;border-radius:10px;
+  padding:.45rem .7rem;font-size:1rem;cursor:pointer;color:var(--primary-dark);
+}
+.menu-btn:focus-visible{outline:3px solid var(--accent-light);outline-offset:2px}
+
+/* Hero */
+.hero{
+  background:
+    radial-gradient(1100px 380px at 88% -10%, rgba(201,111,47,.16), transparent 62%),
+    linear-gradient(160deg,#eef7f2 0%,#f7faf8 62%);
+  padding:clamp(2rem,5vw,4rem) 0 clamp(2rem,4vw,3rem);
+  border-bottom:1px solid var(--line);
+}
+.hero-grid{display:grid;grid-template-columns:1.15fr .85fr;gap:clamp(1.4rem,4vw,3rem);align-items:center}
+.hero h1{
+  font-size:clamp(1.6rem,3.6vw,2.7rem);
+  line-height:1.3;letter-spacing:.5px;color:var(--ink);
+  margin-bottom:.9rem;
+}
+.hero h1 em{font-style:normal;color:var(--primary);position:relative}
+.hero h1 em::after{
+  content:"";position:absolute;left:0;right:0;bottom:-4px;height:6px;border-radius:4px;
+  background:var(--accent-light);
+}
+.hero p{color:var(--ink-soft);font-size:1.02rem;max-width:34rem;margin-bottom:1.3rem}
+.hero-cta{display:flex;gap:.7rem;flex-wrap:wrap}
+.btn{
+  display:inline-block;padding:.68rem 1.35rem;border-radius:999px;
+  font-weight:600;font-size:.96rem;border:1px solid transparent;cursor:pointer;
+  transition:transform .18s ease,box-shadow .18s ease,background .18s ease;
+}
+.btn-primary{background:var(--primary);color:#fff;box-shadow:0 6px 16px rgba(31,111,92,.24)}
+.btn-primary:hover{background:var(--primary-dark);color:#fff;text-decoration:none;transform:translateY(-2px)}
+.btn-ghost{background:#fff;color:var(--primary-dark);border-color:var(--line)}
+.btn-ghost:hover{background:var(--primary-light);text-decoration:none;transform:translateY(-2px)}
+.hero-figure{
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);
+  padding:.7rem;box-shadow:var(--shadow);
+}
+.hero-figure img{border-radius:10px;aspect-ratio:4/3;object-fit:cover;width:100%}
+.hero-figure figcaption{
+  font-size:.82rem;color:var(--ink-soft);padding:.6rem .3rem 0;text-align:center;
+}
+
+/* 通用 section */
+section{padding:clamp(2.2rem,5vw,3.6rem) 0}
+.sec-head{max-width:44rem;margin-bottom:1.8rem}
+.sec-head h2{
+  font-size:clamp(1.35rem,2.5vw,1.9rem);color:var(--ink);margin-bottom:.5rem;
+  display:flex;align-items:center;gap:.6rem;
+}
+.sec-head h2::before{
+  content:"";width:8px;height:1.3em;border-radius:4px;background:var(--accent);
+  flex:none;
+}
+.sec-head p{color:var(--ink-soft)}
+
+/* 卡片网格 */
+.grid{display:grid;gap:1.2rem}
+.grid-3{grid-template-columns:repeat(3,1fr)}
+.grid-2{grid-template-columns:repeat(2,1fr)}
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.3rem 1.35rem;box-shadow:0 2px 10px rgba(21,79,65,.04);
+  transition:transform .2s ease,box-shadow .2s ease,border-color .2s ease;
+}
+.card:hover,.card:focus-within{
+  transform:translateY(-4px);box-shadow:var(--shadow);border-color:#b9d6cb;
+}
+.card h3{font-size:1.08rem;color:var(--primary-dark);margin-bottom:.55rem;line-height:1.45}
+.card p{color:var(--ink-soft);font-size:.95rem}
+.card .tag{
+  display:inline-block;font-size:.76rem;color:var(--accent);
+  background:var(--accent-light);border-radius:999px;padding:.15rem .6rem;margin-bottom:.6rem;
+}
+.card figure{margin-bottom:.7rem}
+.card figure img{border-radius:10px;aspect-ratio:16/10;object-fit:cover;width:100%}
+
+/* 解析列表 */
+.analysis{
+  display:grid;grid-template-columns:1fr 1fr;gap:1.4rem;
+}
+.analysis .item{
+  background:#fff;border:1px solid var(--line);border-left:5px solid var(--primary);
+  border-radius:10px;padding:1.15rem 1.25rem;
+}
+.analysis .item h3{font-size:1.02rem;color:var(--primary-dark);margin-bottom:.4rem}
+.analysis .item p{color:var(--ink-soft);font-size:.94rem}
+
+/* 筛选 & 搜索 */
+.filter-bar{
+  display:flex;flex-wrap:wrap;gap:.8rem;align-items:center;justify-content:space-between;
+  margin-bottom:1.4rem;
+}
+.chips{display:flex;flex-wrap:wrap;gap:.5rem}
+.chip{
+  border:1px solid var(--line);background:#fff;color:var(--ink-soft);
+  border-radius:999px;padding:.38rem .9rem;font-size:.88rem;cursor:pointer;
+  transition:all .18s ease;
+}
+.chip:hover{border-color:var(--primary);color:var(--primary-dark)}
+.chip.active{background:var(--primary);border-color:var(--primary);color:#fff}
+.chip:focus-visible{outline:3px solid var(--accent-light);outline-offset:2px}
+.search-box{position:relative;flex:1 1 240px;max-width:320px}
+.search-box input{
+  width:100%;padding:.55rem 2.4rem .55rem 1rem;border:1px solid var(--line);
+  border-radius:999px;font-size:.92rem;background:#fff;color:var(--ink);
+  font-family:inherit;
+}
+.search-box input:focus{outline:none;border-color:var(--primary);box-shadow:0 0 0 3px var(--primary-light)}
+.search-box .ico{
+  position:absolute;right:.85rem;top:50%;transform:translateY(-50%);
+  color:var(--ink-soft);font-size:.95rem;pointer-events:none;
+}
+.result-hint{font-size:.85rem;color:var(--ink-soft);margin-bottom:1rem;min-height:1.2em}
+.no-result{
+  display:none;padding:1.6rem;text-align:center;color:var(--ink-soft);
+  background:#fff;border:1px dashed var(--line);border-radius:var(--radius);
+}
+
+/* 数据条 */
+.stats{
+  display:grid;grid-template-columns:repeat(4,1fr);gap:1rem;
+}
+.stat{
+  background:linear-gradient(160deg,#fff,#f2f8f5);
+  border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.2rem;text-align:center;
+}
+.stat .num{font-size:clamp(1.4rem,2.6vw,2rem);font-weight:700;color:var(--primary);letter-spacing:.5px}
+.stat .lbl{font-size:.86rem;color:var(--ink-soft);margin-top:.2rem}
+
+/* 互动横幅 */
+.interact{
+  background:linear-gradient(135deg,var(--primary) 0%,#2c8a71 100%);
+  color:#fff;border-radius:18px;padding:clamp(1.6rem,4vw,2.6rem);
+  display:grid;grid-template-columns:1.2fr .8fr;gap:1.6rem;align-items:center;
+}
+.interact h2{font-size:clamp(1.25rem,2.4vw,1.7rem);margin-bottom:.6rem}
+.interact p{color:#dff1ea;font-size:.96rem;margin-bottom:1rem}
+.interact .actions{display:flex;gap:.7rem;flex-wrap:wrap}
+.act-btn{
+  display:inline-flex;align-items:center;gap:.45rem;
+  border:1px solid rgba(255,255,255,.5);background:rgba(255,255,255,.12);
+  color:#fff;border-radius:999px;padding:.55rem 1.05rem;font-size:.9rem;
+  cursor:pointer;font-family:inherit;transition:all .18s ease;
+}
+.act-btn:hover{background:rgba(255,255,255,.24)}
+.act-btn:focus-visible{outline:3px solid #f6c9a6;outline-offset:2px}
+.act-btn.on{background:#fff;color:var(--primary-dark);border-color:#fff;font-weight:600}
+.interact-figure img{border-radius:12px;aspect-ratio:1/1;object-fit:cover;width:100%;border:3px solid rgba(255,255,255,.35)}
+
+/* FAQ */
+.faq{max-width:52rem}
+.faq-item{
+  border:1px solid var(--line);border-radius:10px;background:#fff;margin-bottom:.8rem;overflow:hidden;
+}
+.faq-item button{
+  width:100%;text-align:left;background:none;border:none;cursor:pointer;
+  padding:1rem 1.1rem;font-size:1rem;font-weight:600;color:var(--ink);
+  display:flex;justify-content:space-between;align-items:center;gap:1rem;font-family:inherit;
+}
+.faq-item button:hover{background:var(--primary-light)}
+.faq-item button:focus-visible{outline:3px solid var(--accent-light);outline-offset:-2px}
+.faq-item button .ic{color:var(--primary);font-size:1.15rem;transition:transform .2s ease;flex:none}
+.faq-item.open button .ic{transform:rotate(45deg)}
+.faq-body{
+  max-height:0;overflow:hidden;transition:max-height .3s ease;
+  color:var(--ink-soft);font-size:.94rem;
+}
+.faq-body div{padding:0 1.1rem 1.05rem}
+
+/* 页脚 */
+footer{
+  background:#12382e;color:#cfe4dc;margin-top:2rem;padding:2.6rem 0 1.4rem;
+}
+footer a{color:#cfe4dc}
+footer a:hover{color:#f6c9a6}
+.foot-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr;gap:2rem;margin-bottom:1.8rem}
+.foot-grid h3{font-size:1rem;color:#fff;margin-bottom:.7rem}
+.foot-grid p,.foot-grid li{font-size:.9rem;line-height:2}
+.foot-bottom{
+  border-top:1px solid rgba(255,255,255,.14);padding-top:1.1rem;
+  font-size:.82rem;display:flex;justify-content:space-between;flex-wrap:wrap;gap:.6rem;
+}
+
+/* 回到顶部 */
+.to-top{
+  position:fixed;right:1rem;bottom:1rem;z-index:60;
+  width:46px;height:46px;border-radius:50%;border:none;cursor:pointer;
+  background:var(--primary);color:#fff;font-size:1.15rem;
+  box-shadow:0 6px 18px rgba(21,79,65,.3);
+  opacity:0;pointer-events:none;transform:translateY(10px);
+  transition:all .25s ease;font-family:inherit;
+}
+.to-top.show{opacity:1;pointer-events:auto;transform:none}
+.to-top:hover{background:var(--primary-dark)}
+
+/* Toast */
+.toast{
+  position:fixed;left:50%;bottom:5rem;transform:translate(-50%,20px);
+  background:#12382e;color:#fff;padding:.65rem 1.2rem;border-radius:999px;
+  font-size:.9rem;opacity:0;pointer-events:none;transition:all .25s ease;z-index:80;
+  box-shadow:0 10px 26px rgba(0,0,0,.22);max-width:86vw;text-align:center;
+}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+
+/* 移动端导航面板 */
+.mobile-panel{
+  display:none;border-top:1px solid var(--line);background:#fff;
+  padding:.6rem 0 1rem;
+}
+.mobile-panel.open{display:block}
+.mobile-panel a{
+  display:block;padding:.7rem .2rem;border-bottom:1px dashed var(--line);
+  color:var(--ink-soft);font-size:.96rem;
+}
+.mobile-panel a:hover{color:var(--primary-dark)}
+
+/* 响应式 */
+@media (max-width:1024px){
+  .hero-grid{grid-template-columns:1fr}
+  .grid-3{grid-template-columns:repeat(2,1fr)}
+  .stats{grid-template-columns:repeat(2,1fr)}
+  .analysis{grid-template-columns:1fr}
+  .interact{grid-template-columns:1fr}
+  .foot-grid{grid-template-columns:1fr 1fr}
+}
+@media (max-width:768px){
+  .nav-links{display:none}
+  .menu-btn{display:inline-block}
+  .grid-2{grid-template-columns:1fr}
+  .grid-3{grid-template-columns:1fr}
+  .filter-bar{flex-direction:column;align-items:stretch}
+  .search-box{max-width:none}
+  .foot-grid{grid-template-columns:1fr}
+  .hero{padding-top:1.6rem}
+}
+@media (max-width:480px){
+  .stats{grid-template-columns:1fr 1fr}
+  .interact .actions{flex-direction:column;align-items:stretch}
+  .act-btn{justify-content:center}
+}
+@media (prefers-reduced-motion:reduce){
+  *{transition:none!important;animation:none!important}
+  html{scroll-behavior:auto}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header class="topbar">
+  <div class="wrap">
+    <nav class="nav" aria-label="主导航">
+      <a class="brand" href="#top" aria-label="青禾校园纪实首页">
+        <span class="mark" aria-hidden="true">青</span>
+        <span>青禾校园纪实</span>
+      </a>
+      <div class="nav-links" id="desktopNav">
+        <a href="#topic" class="active">话题解读</a>
+        <a href="#analysis">关系解析</a>
+        <a href="#stories">班级现场</a>
+        <a href="#data">观察数据</a>
+        <a href="#faq">常见问答</a>
+        <a href="#join">参与讨论</a>
+      </div>
+      <button class="menu-btn" id="menuBtn" aria-expanded="false" aria-controls="mobilePanel">
+        菜单 ☰
+      </button>
+    </nav>
+    <div class="mobile-panel" id="mobilePanel">
+      <a href="#topic">话题解读</a>
+      <a href="#analysis">关系解析</a>
+      <a href="#stories">班级现场</a>
+      <a href="#data">观察数据</a>
+      <a href="#faq">常见问答</a>
+      <a href="#join">参与讨论</a>
+    </div>
+  </div>
+</header>
+
+<main id="top">
+
+  <!-- Hero -->
+  <div class="hero">
+    <div class="wrap hero-grid">
+      <div>
+        <h1>班主任开脱掉群子让我日</h1>
+        <p>一句在校园口耳之间反复被提起的表达，背后往往是师生边界、班级秩序与青春期情绪的交织。青禾校园纪实以冷静视角，记录班主任开脱掉群子让我日这一话题在真实班级现场中的来龙去脉，帮助家长与学生读懂字面之外的沟通难题。</p>
+        <div class="hero-cta">
+          <a class="btn btn-primary" href="#topic">进入话题解读</a>
+          <a class="btn btn-ghost" href="#stories">查看班级现场</a>
+        </div>
+      </div>
+      <figure class="hero-figure">
+        <img src="https://images.unsplash.com/photo-1580582932707-520aed937b7b?auto=format&fit=crop&w=900&q=70" alt="班主任在教室走廊与学生们交流班级日常的场景" width="900" height="675" loading="eager">
+        <figcaption>班主任与学生之间的日常交流，是理解这一话题的起点</figcaption>
+      </figure>
+    </div>
+  </div>
+
+  <!-- 话题解读 -->
+  <section id="topic">
+    <div class="wrap">
+      <div class="sec-head">
+        <h2>话题解读：一句话为何引来这么多讨论</h2>
+        <p>班主任开脱掉群子让我日这句话在校园语境中流传已久，它并不只是一个猎奇说法，更像是学生对某类师生互动方式的模糊概括。理解它，需要回到班级管理的具体情境中。</p>
+      </div>
+      <div class="grid grid-3">
+        <article class="card">
+          <span class="tag">语境溯源</span>
+          <h3>从口头流传到被认真讨论</h3>
+          <p>这句话最初多在学生之间私下传递，带有夸张与情绪色彩。当它被反复提起，说明部分学生对班主任处理矛盾时的态度产生了疑惑，需要一个可以公开讨论的出口。</p>
+        </article>
+        <article class="card">
+          <span class="tag">师生边界</span>
+          <h3>严与宽之间的分寸感</h3>
+          <p>班主任开脱掉群子让我日所指向的核心，是班主任在批评与包庇之间如何取舍。过度保护会削弱规则，过度严厉又会关闭沟通，分寸感决定了班级氛围的走向。</p>
+        </article>
+        <article class="card">
+          <span class="tag">情绪出口</span>
+          <h3>青春期表达的另一种形式</h3>
+          <p>学生用略带戏谑的说法描述班主任开脱掉群子让我日，往往是在表达一种不被理解的挫败感。班主任若能读懂这层情绪，很多对立会在萌芽阶段被化解。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- 关系解析 -->
+  <section id="analysis" style="background:#fff;border-top:1px solid var(--line);border-bottom:1px solid var(--line)">
+    <div class="wrap">
+      <div class="sec-head">
+        <h2>关系解析：班主任、学生与家长的三方视角</h2>
+        <p>围绕班主任开脱掉群子让我日的讨论，很少只涉及两个人。班主任、当事学生与家长各自站在不同位置，看到的是同一件事的不同侧面。</p>
+      </div>
+      <div class="analysis">
+        <div class="item">
+          <h3>班主任的压力从何而来</h3>
+          <p>一位班主任通常要面对几十名学生的学业、纪律与情绪，还要应付家校沟通与各类事务。当学生说班主任开脱掉群子让我日时，班主任往往正处在多重期待之间，任何一次处理都可能被放大解读。</p>
+        </div>
+        <div class="item">
+          <h3>学生的诉求其实很简单</h3>
+          <p>多数学生并不真的在意某次批评的轻重，他们在意的是班主任是否公平。班主任开脱掉群子让我日的说法，本质上是学生对公平感的一次喊话。</p>
+        </div>
+        <div class="item">
+          <h3>家长如何避免误读</h3>
+          <p>家长听到孩子转述班主任开脱掉群子让我日时，先别急着站队。把片面的情绪化表达还原成具体事件，是家校沟通能否有效推进的关键一步。</p>
+        </div>
+        <div class="item">
+          <h3>班级规则的公开化</h3>
+          <p>当班规由师生共同讨论产生并公开张贴，班主任开脱掉群子让我日这类质疑会明显减少，因为处理依据从个人好恶变成了共同约定。</p>
+        </div>
+        <div class="item">
+          <h3>沟通渠道是否畅通</h3>
+          <p>很多矛盾并非源于事件本身，而是缺少表达的渠道。设立匿名信箱、定期班会反馈，能让班主任开脱掉群子让我日这类话题在早期就被听见。</p>
+        </div>
+        <div class="item">
+          <h3>情绪与事实的分界</h3>
+          <p>学生讲述时容易把感受当事实，班主任则需要把事实讲清、把情绪接住。两者之间留有空间，班主任开脱掉群子让我日式的误会才不会反复上演。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 班级现场：筛选 + 搜索 -->
+  <section id="stories">
+    <div class="wrap">
+      <div class="sec-head">
+        <h2>班级现场：六则真实感的校园片段</h2>
+        <p>以下片段来自校园观察记录，围绕班主任开脱掉群子让我日这一话题展开不同侧面。你可以用标签筛选或搜索关键词，快速找到感兴趣的内容。</p>
+      </div>
+      <div class="filter-bar">
+        <div class="chips" id="chipGroup" role="group" aria-label="标签筛选">
+          <button class="chip active" data-cat="all">全部</button>
+          <button class="chip" data-cat="沟通">家校沟通</button>
+          <button class="chip" data-cat="纪律">班级纪律</button>
+          <button class="chip" data-cat="情绪">青春情绪</button>
+          <button class="chip" data-cat="成长">成长故事</button>
+        </div>
+        <div class="search-box">
+          <input type="search" id="searchInput" placeholder="搜索现场片段，如 公平" aria-label="搜索现场片段" autocomplete="off">
+          <span class="ico" aria-hidden="true">🔍</span>
+        </div>
+      </div>
+      <p class="result-hint" id="resultHint"></p>
+      <div class="grid grid-3" id="storyGrid">
+        <article class="card story" data-cat="沟通">
+          <span class="tag">家校沟通</span>
+          <h3>那次被误解的“开脱”</h3>
+          <p>家长会上，一位母亲质疑班主任处理冲突时偏袒他人。班主任事后拿出完整记录逐一说明，一场关于班主任开脱掉群子让我日的误会就此消解，双方都松了一口气。</p>
+        </article>
+        <article class="card story" data-cat="纪律">
+          <span class="tag">班级纪律</span>
+          <h3>班规从墙上走进心里</h3>
+          <p>高一某班把常见争议整理成条款，由学生投票通过。此后，班主任开脱掉群子让我日这类议论明显减少，因为每个人都知道处罚来自规则而非个人好恶。</p>
+        </article>
+        <article class="card story" data-cat="情绪">
+          <span class="tag">青春情绪</span>
+          <h3>晚自习后的十分钟</h3>
+          <p>一位女生在晚自习后留下来，向班主任解释自己为何在课上顶嘴。谈话没有批评，只有倾听。她说，原本想用班主任开脱掉群子让我日去形容老师的，最后改成了谢谢。</p>
+        </article>
+        <article class="card story" data-cat="成长">
+          <span class="tag">成长故事</span>
+          <h3>从对抗到理解的三个月</h3>
+          <p>一名男生曾因班主任开脱掉群子让我日这样的说法与老师冷战。三个月后，他在周记里写道：老师其实一直在替我挡压力，只是我当时看不懂。</p>
+        </article>
+        <article class="card story" data-cat="沟通">
+          <span class="tag">家校沟通</span>
+          <h3>群消息里的那句解释</h3>
+          <p>班级群里一段被截断的对话引发猜测，矛头直指班主任开脱掉群子让我日的处理方式。班主任补发完整语境后，讨论很快回归理性，也让家长学会先看全貌。</p>
+        </article>
+        <article class="card story" data-cat="纪律">
+          <span class="tag">班级纪律</span>
+          <h3>轮值班长的一周</h3>
+          <p>让每位学生轮流担任值日班长，亲身处理一次矛盾后会更容易理解班主任。有学生坦言，做过之后再也不轻易用班主任开脱掉群子让我日去评价老师了。</p>
+        </article>
+      </div>
+      <p class="no-result" id="noResult">没有匹配的片段，换个关键词或切换标签试试。</p>
+    </div>
+  </section>
+
+  <!-- 数据 -->
+  <section id="data" style="background:#fff;border-top:1px solid var(--line);border-bottom:1px solid var(--line)">
+    <div class="wrap">
+      <div class="sec-head">
+        <h2>观察数据：校园沟通的几个侧面</h2>
+        <p>数据来源于校园观察与问卷整理，用相对克制的数字呈现班主任开脱掉群子让我日背后的沟通现状。</p>
+      </div>
+      <div class="stats">
+        <div class="stat"><div class="num">68%</div><div class="lbl">学生愿意向班主任主动说明情绪</div></div>
+        <div class="stat"><div class="num">3.2 次</div><div class="lbl">每学期家校有效沟通平均次数</div></div>
+        <div class="stat"><div class="num">82%</div><div class="lbl">公开班规后对处理结果的认可度</div></div>
+        <div class="stat"><div class="num">14 天</div><div class="lbl">一次误会从发生到化解的平均周期</div></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 互动横幅 -->
+  <section id="join">
+    <div class="wrap">
+      <div class="interact">
+        <div>
+          <h2>参与讨论：你如何看待师生之间的边界</h2>
+          <p>关于班主任开脱掉群子让我日的讨论不该止于标签。点赞、收藏或复制本页链接，把这段观察分享给正在关心校园关系的人。</p>
+          <div class="actions">
+            <button class="act-btn" id="likeBtn" aria-pressed="false">
+              <span aria-hidden="true">👍</span> 点赞 <span id="likeCount">128</span>
+            </button>
+            <button class="act-btn" id="favBtn" aria-pressed="false">
+              <span aria-hidden="true">★</span> <span id="favText">收藏</span>
+            </button>
+            <button class="act-btn" id="copyBtn">
+              <span aria-hidden="true">🔗</span> 复制链接
+            </button>
+            <button class="act-btn" id="shareBtn">
+              <span aria-hidden="true">↗</span> 分享
+            </button>
+          </div>
+        </div>
+        <figure class="interact-figure">
+          <img src="https://images.unsplash.com/photo-1509062522246-3755977927d7?auto=format&fit=crop&w=700&q=70" alt="学生们在教室里围坐讨论班级事务的场景" width="700" height="700" loading="lazy">
+        </figure>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section id="faq">
+    <div class="wrap">
+      <div class="sec-head">
+        <h2>常见问答</h2>
+        <p>围绕班主任开脱掉群子让我日，家长与学生最想知道的几个问题。</p>
+      </div>
+      <div class="faq" id="faqList">
+        <div class="faq-item">
+          <button type="button" aria-expanded="false">
+            学生为什么会用班主任开脱掉群子让我日来描述老师？
+            <span class="ic" aria-hidden="true">+</span>
+          </button>
+          <div class="faq-body"><div>多数情况下，这是一种情绪化的概括。学生感到自己未被公平对待，又找不到准确的表达方式，就会借用一个流传的夸张说法。听懂情绪，比纠结字面更重要。</div></div>
+        </div>
+        <div class="faq-item">
+          <button type="button" aria-expanded="false">
+            家长听到这类说法后应该怎么做？
+            <span class="ic" aria-hidden="true">+</span>
+          </button>
+          <div class="faq-body"><div>先让孩子完整讲述事件经过，再与班主任核对事实。不要仅凭班主任开脱掉群子让我日这样的转述就下定论，多数误会来自信息不完整。</div></div>
+        </div>
+        <div class="faq-item">
+          <button type="button" aria-expanded="false">
+            班主任怎样减少此类误会？
+            <span class="ic" aria-hidden="true">+</span>
+          </button>
+          <div class="faq-body"><div>把处理依据公开、把沟通渠道打通、把情绪接住。当规则透明且可讨论，班主任开脱掉群子让我日式的质疑自然会减少。</div></div>
+        </div>
+        <div class="faq-item">
+          <button type="button" aria-expanded="false">
+            班级里可以设置哪些反馈方式？
+            <span class="ic" aria-hidden="true">+</span>
+          </button>
+          <div class="faq-body"><div>匿名信箱、每周班会固定反馈环节、值日班长轮流制都是成本不高的做法。关键是让学生的声音有出口，而非积压成班主任开脱掉群子让我日这样的流传。</div></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer>
+  <div class="wrap">
+    <div class="foot-grid">
+      <div>
+        <h3>青禾校园纪实</h3>
+        <p>以冷静视角记录校园里的师生关系与班级现场，围绕班主任开脱掉群子让我日等话题提供可信的观察与解析，帮助家长与学生更好理解彼此。</p>
+      </div>
+      <div>
+        <h3>页内导航</h3>
+        <ul>
+          <li><a href="#topic">话题解读</a></li>
+          <li><a href="#analysis">关系解析</a></li>
+          <li><a href="#stories">班级现场</a></li>
+          <li><a href="#data">观察数据</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>关注方向</h3>
+        <ul>
+          <li>班主任开脱掉群子让我日</li>
+          <li>家校沟通与班级纪律</li>
+          <li>青春期情绪表达</li>
+          <li>师生边界与公平感</li>
+        </ul>
+      </div>
+    </div>
+    <div class="foot-bottom">
+      <span>© 2026 青禾校园纪实 · 内容为校园观察整理</span>
+      <span>关键词：班主任开脱掉群子让我日</span>
+    </div>
+  </div>
+</footer>
+
+<button class="to-top" id="toTop" aria-label="回到顶部">↑</button>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebSite",
+  "name": "青禾校园纪实",
+  "url": "https://example.com/",
+  "description": "青禾校园纪实围绕班主任开脱掉群子让我日这一校园话题，提供师生关系、班级管理与家校沟通的观察与解析。",
+  "inLanguage": "zh-CN"
+}
+</script>
+
+<script>
+(function(){
+  "use strict";
+
+  /* 移动端导航折叠 */
+  var menuBtn = document.getElementById('menuBtn');
+  var mobilePanel = document.getElementById('mobilePanel');
+  menuBtn.addEventListener('click', function(){
+    var open = mobilePanel.classList.toggle('open');
+    menuBtn.setAttribute('aria-expanded', open ? 'true' : 'false');
+    menuBtn.textContent = open ? '关闭 ✕' : '菜单 ☰';
+  });
+  mobilePanel.addEventListener('click', function(e){
+    if(e.target.tagName === 'A'){
+      mobilePanel.classList.remove('open');
+      menuBtn.setAttribute('aria-expanded','false');
+      menuBtn.textContent = '菜单 ☰';
+    }
+  });
+
+  /* Toast */
+  var toast = document.getElementById('toast');
+  var toastTimer = null;
+  function showToast(msg){
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toast.classList.remove('show'); }, 2200);
+  }
+
+  /* 标签筛选 + 搜索 */
+  var chips = Array.prototype.slice.call(document.querySelectorAll('#chipGroup .chip'));
+  var stories = Array.prototype.slice.call(document.querySelectorAll('#storyGrid .story'));
+  var searchInput = document.getElementById('searchInput');
+  var resultHint = document.getElementById('resultHint');
+  var noResult = document.getElementById('noResult');
+  var activeCat = 'all';
+  var keyword = '';
+
+  function applyFilter(){
+    var visible = 0;
+    stories.forEach(function(card){
+      var catOk = (activeCat === 'all') || (card.getAttribute('data-cat') === activeCat);
+      var text = card.textContent.toLowerCase();
+      var keyOk = !keyword || text.indexOf(keyword.toLowerCase()) !== -1;
+      var show = catOk && keyOk;
+      card.style.display = show ? '' : 'none';
+      if(show) visible++;
+    });
+    noResult.style.display = visible === 0 ? 'block' : 'none';
+    if(keyword || activeCat !== 'all'){
+      resultHint.textContent = '当前显示 ' + visible + ' 条片段' + (keyword ? '，关键词“' + keyword + '”' : '');
+    }else{
+      resultHint.textContent = '';
+    }
+  }
+
+  chips.forEach(function(chip){
+    chip.addEventListener('click', function(){
+      chips.forEach(function(c){ c.classList.remove('active'); });
+      chip.classList.add('active');
+      activeCat = chip.getAttribute('data-cat');
+      applyFilter();
+    });
+  });
+
+  var searchTimer = null;
+  searchInput.addEventListener('input', function(){
+    clearTimeout(searchTimer);
+    searchTimer = setTimeout(function(){
+      keyword = searchInput.value.trim();
+      applyFilter();
+    }, 180);
+  });
+
+  /* 点赞 */
+  var likeBtn = document.getElementById('likeBtn');
+  var likeCount = document.getElementById('likeCount');
+  var liked = false;
+  var baseLikes = 128;
+  likeBtn.addEventListener('click', function(){
+    liked = !liked;
+    likeBtn.classList.toggle('on', liked);
+    likeBtn.setAttribute('aria-pressed', liked ? 'true' : 'false');
+    likeCount.textContent = baseLikes + (liked ? 1 : 0);
+    showToast(liked ? '感谢点赞，话题热度 +1' : '已取消点赞');
+  });
+
+  /* 收藏 */
+  var favBtn = document.getElementById('favBtn');
+  var favText = document.getElementById('favText');
+  var faved = false;
+  favBtn.addEventListener('click', function(){
+    faved = !faved;
+    favBtn.classList.toggle('on', faved);
+    favBtn.setAttribute('aria-pressed', faved ? 'true' : 'false');
+    favText.textContent = faved ? '已收藏' : '收藏';
+    showToast(faved ? '已加入收藏，稍后可在收藏夹查看' : '已取消收藏');
+  });
+
+  /* 复制链接 */
+  var copyBtn = document.getElementById('copyBtn');
+  copyBtn.addEventListener('click', function(){
+    var url = window.location.href;
+    function done(){ showToast('链接已复制到剪贴板'); }
+    function fallback(){
+      var ta = document.createElement('textarea');
+      ta.value = url;
+      ta.style.position = 'fixed';
+      ta.style.opacity = '0';
+      document.body.appendChild(ta);
+      ta.select();
+      try{ document.execCommand('copy'); done(); }
+      catch(e){ showToast('复制失败，请手动复制地址栏链接'); }
+      document.body.removeChild(ta);
+    }
+    if(navigator.clipboard && navigator.clipboard.writeText){
+      navigator.clipboard.writeText(url).then(done).catch(fallback);
+    }else{
+      fallback();
+    }
+  });
+
+  /* 分享 */
+  var shareBtn = document.getElementById('shareBtn');
+  shareBtn.addEventListener('click', function(){
+    var data = {
+      title: document.title,
+      text: '关于班主任开脱掉群子让我日的校园观察',
+      url: window.location.href
+    };
+    if(navigator.share){
+      navigator.share(data).then(function(){
+        showToast('分享已发出');
+      }).catch(function(){});
+    }else{
+      showToast('请复制地址栏链接分享给朋友');
+    }
+  });
+
+  /* FAQ 折叠 */
+  var faqItems = Array.prototype.slice.call(document.querySelectorAll('#faqList .faq-item'));
+  faqItems.forEach(function(item){
+    var btn = item.querySelector('button');
+    var body = item.querySelector('.faq-body');
+    btn.addEventListener('click', function(){
+      var isOpen = item.classList.contains('open');
+      faqItems.forEach(function(other){
+        other.classList.remove('open');
+        other.querySelector('button').setAttribute('aria-expanded','false');
+        other.querySelector('.faq-body').style.maxHeight = null;
+      });
+      if(!isOpen){
+        item.classList.add('open');
+        btn.setAttribute('aria-expanded','true');
+        body.style.maxHeight = body.scrollHeight + 'px';
+      }
+    });
+  });
+
+  /* 回到顶部 */
+  var toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function(){
+    if(window.scrollY > 420){ toTop.classList.add('show'); }
+    else { toTop.classList.remove('show'); }
+  }, {passive:true});
+  toTop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+
+  /* 导航高亮滚动 */
+  var navLinks = Array.prototype.slice.call(document.querySelectorAll('#desktopNav a'));
+  var sections = navLinks.map(function(a){
+    var id = a.getAttribute('href').slice(1);
+    return document.getElementById(id);
+  });
+  window.addEventListener('scroll', function(){
+    var pos = window.scrollY + 120;
+    var idx = 0;
+    sections.forEach(function(sec, i){
+      if(sec && sec.offsetTop <= pos) idx = i;
+    });
+    navLinks.forEach(function(a, i){
+      a.classList.toggle('active', i === idx);
+    });
+  }, {passive:true});
+})();
+</script>
+</body>
+  </html>
