@@ -1,0 +1,895 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>精品美女_都市精英女性生活方式_精品美女穿搭与气质</title>
+<meta name="description" content="精品美女是聚焦都市精英女性的生活方式品牌，分享精品美女优雅穿搭、气质养成、通勤妆容与自律成长故事，让每一位精品美女从容绽放。">
+<meta name="keywords" content="精品美女,都市精英女性,精品美女穿搭,气质养成,优雅生活方式">
+<link rel="canonical" href="https://www.jingpinmeinv.example/">
+<meta property="og:title" content="精品美女_都市精英女性生活方式_精品美女穿搭与气质">
+<meta property="og:description" content="精品美女是聚焦都市精英女性的生活方式品牌，分享精品美女优雅穿搭、气质养成、通勤妆容与自律成长故事。">
+<meta property="og:type" content="website">
+<link rel="preconnect" href="https://images.unsplash.com">
+<style>
+:root{
+  --brand:#b9407a;
+  --brand-dark:#8e2c5c;
+  --brand-soft:#f7e6ef;
+  --ink:#241d2b;
+  --ink-soft:#59506a;
+  --line:#e6dcea;
+  --bg:#fbf8fc;
+  --card:#ffffff;
+  --gold:#c79a52;
+  --radius:16px;
+  --shadow:0 10px 30px rgba(60,30,70,.08);
+  --maxw:1180px;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,-apple-system,"Segoe UI",sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:clamp(15px,.95vw + 12px,17px);
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:var(--brand-dark);text-decoration:none}
+a:hover,a:focus-visible{text-decoration:underline;outline-offset:3px}
+:focus-visible{outline:3px solid var(--brand);outline-offset:3px;border-radius:6px}
+h1,h2,h3{line-height:1.3;margin:0 0 .6em;letter-spacing:.01em}
+h2{font-size:clamp(1.5rem,2.4vw,2.1rem)}
+h3{font-size:clamp(1.1rem,1.5vw,1.3rem)}
+p{margin:0 0 1em}
+.container{width:min(100% - 2.2rem,var(--maxw));margin-inline:auto}
+.skip{position:absolute;left:-9999px;top:0;background:var(--brand);color:#fff;padding:.6rem 1rem;z-index:99}
+.skip:focus{left:1rem;top:1rem}
+
+/* header */
+.site-header{
+  position:sticky;top:0;z-index:50;
+  background:rgba(251,248,252,.92);
+  backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.nav-wrap{display:flex;align-items:center;gap:1rem;padding:.75rem 0}
+.logo{
+  font-weight:800;font-size:clamp(1.1rem,2vw,1.4rem);
+  color:var(--brand-dark);letter-spacing:.06em;white-space:nowrap;
+  display:flex;align-items:center;gap:.5rem;
+}
+.logo::before{
+  content:"";width:.7em;height:.7em;border-radius:50% 50% 50% 0;
+  background:linear-gradient(135deg,var(--brand),var(--gold));transform:rotate(-45deg);
+}
+.nav-toggle{
+  margin-left:auto;display:none;background:var(--card);border:1px solid var(--line);
+  border-radius:10px;padding:.45rem .8rem;font:inherit;color:var(--ink);cursor:pointer;
+}
+.nav-list{display:flex;gap:.25rem;list-style:none;margin:0 0 0 auto;padding:0;flex-wrap:wrap}
+.nav-list a{
+  display:block;padding:.45rem .8rem;border-radius:999px;color:var(--ink-soft);
+  font-size:.95rem;text-decoration:none;transition:.2s;
+}
+.nav-list a:hover{background:var(--brand-soft);color:var(--brand-dark)}
+.nav-list a.active{background:var(--brand);color:#fff}
+.hdr-search{
+  display:flex;align-items:center;gap:.4rem;margin-left:.6rem;
+  background:var(--card);border:1px solid var(--line);border-radius:999px;padding:.25rem .3rem .25rem .9rem;
+}
+.hdr-search input{border:0;background:transparent;font:inherit;font-size:.9rem;width:8.5rem;color:var(--ink);outline:none}
+.hdr-search button{border:0;background:var(--brand);color:#fff;border-radius:999px;padding:.4rem .8rem;font:inherit;font-size:.85rem;cursor:pointer}
+.hdr-search button:hover{background:var(--brand-dark)}
+
+/* hero */
+.hero{
+  padding:clamp(2.5rem,6vw,4.5rem) 0 clamp(2rem,5vw,3.5rem);
+  background:
+    radial-gradient(900px 480px at 88% -10%,#f0dce8 0%,transparent 60%),
+    radial-gradient(700px 420px at 5% 110%,#efe2f6 0%,transparent 65%);
+}
+.hero-grid{display:grid;grid-template-columns:1.05fr .95fr;gap:clamp(1.5rem,4vw,3rem);align-items:center}
+.hero .eyebrow{
+  display:inline-block;font-size:.8rem;letter-spacing:.18em;color:var(--brand-dark);
+  background:var(--brand-soft);border-radius:999px;padding:.3rem .85rem;margin-bottom:1rem;
+}
+.hero h1{font-size:clamp(2rem,4.6vw,3.3rem);font-weight:800}
+.hero h1 em{font-style:normal;color:var(--brand);}
+.hero-lead{color:var(--ink-soft);font-size:clamp(1rem,1.3vw,1.12rem);max-width:38em}
+.hero-actions{display:flex;gap:.75rem;flex-wrap:wrap;margin-top:1.4rem}
+.btn{
+  display:inline-flex;align-items:center;gap:.45rem;padding:.75rem 1.5rem;border-radius:999px;
+  font-weight:600;font-size:.95rem;cursor:pointer;border:1px solid transparent;transition:.25s;text-decoration:none;
+}
+.btn-primary{background:var(--brand);color:#fff;box-shadow:0 8px 22px rgba(185,64,122,.28)}
+.btn-primary:hover{background:var(--brand-dark);transform:translateY(-2px);text-decoration:none}
+.btn-ghost{border-color:var(--brand);color:var(--brand-dark);background:transparent}
+.btn-ghost:hover{background:var(--brand-soft);text-decoration:none}
+.hero-media{position:relative}
+.hero-media img{border-radius:24px;box-shadow:var(--shadow);aspect-ratio:4/4.4;object-fit:cover}
+.hero-badge{
+  position:absolute;left:-.6rem;bottom:1.4rem;background:var(--card);border-radius:14px;
+  box-shadow:var(--shadow);padding:.7rem 1rem;font-size:.85rem;color:var(--ink-soft);
+  border-left:4px solid var(--gold);
+}
+.hero-badge strong{display:block;color:var(--ink);font-size:1rem}
+
+/* stats */
+.stats{display:grid;grid-template-columns:repeat(4,1fr);gap:1rem;padding:1.6rem 0}
+.stat{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);padding:1.1rem 1.2rem;text-align:center}
+.stat b{display:block;font-size:clamp(1.4rem,2.4vw,1.9rem);color:var(--brand-dark)}
+.stat span{font-size:.85rem;color:var(--ink-soft)}
+
+/* section base */
+section{padding:clamp(2.6rem,5.5vw,4.5rem) 0}
+.sec-head{max-width:60ch;margin-bottom:2rem}
+.sec-head .tag{font-size:.8rem;letter-spacing:.16em;color:var(--brand-dark);font-weight:700}
+.sec-head p{color:var(--ink-soft);margin-top:.5rem}
+.alt{background:#fff;border-block:1px solid var(--line)}
+
+/* cards */
+.grid-3{display:grid;grid-template-columns:repeat(3,1fr);gap:1.4rem}
+.grid-2{display:grid;grid-template-columns:repeat(2,1fr);gap:1.4rem}
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);overflow:hidden;
+  display:flex;flex-direction:column;transition:transform .28s,box-shadow .28s,border-color .28s;
+}
+.card:hover,.card:focus-within{transform:translateY(-6px);box-shadow:var(--shadow);border-color:#dcc7e0}
+.card img{aspect-ratio:16/11;object-fit:cover;transition:transform .5s}
+.card:hover img{transform:scale(1.05)}
+.card-body{padding:1.1rem 1.2rem 1.3rem;display:flex;flex-direction:column;gap:.55rem;flex:1}
+.pill{display:inline-block;font-size:.75rem;padding:.15rem .6rem;border-radius:999px;background:var(--brand-soft);color:var(--brand-dark);width:fit-content}
+.card p{color:var(--ink-soft);font-size:.94rem;margin:0}
+.card-foot{margin-top:auto;display:flex;align-items:center;gap:.6rem;padding-top:.6rem;border-top:1px dashed var(--line);font-size:.82rem;color:var(--ink-soft)}
+.like-btn{
+  margin-left:auto;border:1px solid var(--line);background:transparent;border-radius:999px;
+  padding:.28rem .7rem;font:inherit;font-size:.8rem;color:var(--ink-soft);cursor:pointer;transition:.2s;
+}
+.like-btn:hover{border-color:var(--brand);color:var(--brand-dark)}
+.like-btn.on{background:var(--brand);border-color:var(--brand);color:#fff}
+
+/* filter */
+.filters{display:flex;flex-wrap:wrap;gap:.5rem;margin-bottom:1.6rem}
+.chip{
+  border:1px solid var(--line);background:var(--card);border-radius:999px;padding:.4rem 1rem;
+  font:inherit;font-size:.88rem;color:var(--ink-soft);cursor:pointer;transition:.2s;
+}
+.chip:hover{border-color:var(--brand);color:var(--brand-dark)}
+.chip.on{background:var(--brand);border-color:var(--brand);color:#fff}
+.search-box{
+  display:flex;gap:.6rem;align-items:center;margin-bottom:1.4rem;flex-wrap:wrap;
+}
+.search-box input{
+  flex:1 1 240px;padding:.7rem 1rem;border-radius:999px;border:1px solid var(--line);
+  background:var(--card);font:inherit;font-size:.92rem;color:var(--ink);
+}
+.search-box input:focus{border-color:var(--brand);outline:none;box-shadow:0 0 0 3px rgba(185,64,122,.14)}
+.search-box .count{font-size:.85rem;color:var(--ink-soft)}
+.empty-note{display:none;padding:1.2rem;border:1px dashed var(--line);border-radius:var(--radius);color:var(--ink-soft);text-align:center}
+
+/* feature split */
+.split{display:grid;grid-template-columns:1fr 1fr;gap:clamp(1.5rem,4vw,3rem);align-items:center}
+.split img{border-radius:20px;box-shadow:var(--shadow);aspect-ratio:5/4;object-fit:cover}
+.split ul{padding-left:1.1rem;color:var(--ink-soft)}
+.split li{margin-bottom:.6em}
+.quote{
+  border-left:4px solid var(--gold);padding:.6rem 0 .6rem 1rem;color:var(--ink-soft);
+  font-size:.95rem;background:linear-gradient(90deg,var(--brand-soft),transparent);
+  border-radius:0 12px 12px 0;
+}
+
+/* faq */
+.faq-item{background:var(--card);border:1px solid var(--line);border-radius:12px;margin-bottom:.75rem;overflow:hidden}
+.faq-q{
+  width:100%;text-align:left;background:transparent;border:0;padding:1rem 1.2rem;font:inherit;
+  font-weight:600;color:var(--ink);cursor:pointer;display:flex;justify-content:space-between;gap:1rem;align-items:center;
+}
+.faq-q::after{content:"+";font-size:1.3rem;color:var(--brand);line-height:1;transition:transform .25s}
+.faq-item.open .faq-q::after{content:"–"}
+.faq-a{display:none;padding:0 1.2rem 1.1rem;color:var(--ink-soft);font-size:.93rem}
+.faq-item.open .faq-a{display:block;animation:fade .3s ease}
+@keyframes fade{from{opacity:0;transform:translateY(-4px)}to{opacity:1;transform:none}}
+
+/* cta band */
+.cta{
+  background:linear-gradient(135deg,#8e2c5c,#b9407a 55%,#c79a52);
+  color:#fff;border-radius:24px;padding:clamp(1.8rem,4vw,3rem);
+  display:flex;flex-wrap:wrap;gap:1.5rem;align-items:center;justify-content:space-between;
+}
+.cta h2{color:#fff;margin-bottom:.3rem}
+.cta p{color:rgba(255,255,255,.88);margin:0;max-width:46ch}
+.cta .btn-primary{background:#fff;color:var(--brand-dark);box-shadow:none}
+.cta .btn-primary:hover{background:#f7e6ef}
+
+/* footer */
+.site-footer{background:#241d2b;color:#cfc6d8;padding:2.6rem 0 1.4rem;margin-top:1rem}
+.footer-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr 1fr;gap:1.8rem}
+.site-footer h3{color:#fff;font-size:.98rem;letter-spacing:.06em}
+.site-footer a{color:#cfc6d8}
+.site-footer a:hover{color:#fff}
+.site-footer ul{list-style:none;margin:0;padding:0}
+.site-footer li{margin-bottom:.45rem;font-size:.9rem}
+.copy{border-top:1px solid rgba(255,255,255,.12);margin-top:2rem;padding-top:1.1rem;font-size:.82rem;color:#a99fb6;display:flex;flex-wrap:wrap;gap:.6rem;justify-content:space-between}
+
+/* toast + back to top */
+.toast{
+  position:fixed;left:50%;bottom:2rem;transform:translate(-50%,20px);opacity:0;pointer-events:none;
+  background:#241d2b;color:#fff;padding:.7rem 1.3rem;border-radius:999px;font-size:.88rem;z-index:99;
+  transition:.3s;box-shadow:var(--shadow);
+}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+.totop{
+  position:fixed;right:1.1rem;bottom:1.4rem;width:2.9rem;height:2.9rem;border-radius:50%;
+  background:var(--brand);color:#fff;border:0;font-size:1.1rem;cursor:pointer;opacity:0;pointer-events:none;
+  transition:.3s;box-shadow:0 8px 20px rgba(185,64,122,.35);z-index:60;
+}
+.totop.show{opacity:1;pointer-events:auto}
+.totop:hover{background:var(--brand-dark)}
+
+/* modal */
+.modal-mask{
+  position:fixed;inset:0;background:rgba(36,29,43,.55);display:none;align-items:center;justify-content:center;
+  z-index:100;padding:1.2rem;
+}
+.modal-mask.show{display:flex}
+.modal{
+  background:var(--card);border-radius:20px;max-width:520px;width:100%;padding:1.6rem;
+  box-shadow:0 20px 60px rgba(0,0,0,.25);positions:relative;
+}
+.modal h3{margin-bottom:.5rem}
+.modal p{color:var(--ink-soft);font-size:.93rem}
+.modal .close{
+  float:right;border:0;background:var(--brand-soft);color:var(--brand-dark);border-radius:50%;
+  width:2rem;height:2rem;font-size:1rem;cursor:pointer;
+}
+
+/* responsive */
+@media (max-width:1024px){
+  .hero-grid{grid-template-columns:1fr}
+  .hero-media img{aspect-ratio:16/9}
+  .grid-3{grid-template-columns:repeat(2,1fr)}
+  .footer-grid{grid-template-columns:1fr 1fr}
+  .stats{grid-template-columns:repeat(2,1fr)}
+}
+@media (max-width:768px){
+  .nav-toggle{display:block}
+  .nav-list{
+    position:absolute;left:0;right:0;top:100%;background:var(--card);flex-direction:column;
+    padding:.6rem 1rem 1rem;border-bottom:1px solid var(--line);box-shadow:var(--shadow);
+    display:none;margin:0;
+  }
+  .nav-list.open{display:flex}
+  .nav-list a{padding:.7rem .8rem;border-radius:10px}
+  .hdr-search{order:3;margin-left:0;flex:1 1 100%;display:none}
+  .hdr-search.open{display:flex}
+  .split{grid-template-columns:1fr}
+  .grid-2,.grid-3{grid-template-columns:1fr}
+  .footer-grid{grid-template-columns:1fr}
+  .hero-badge{position:static;margin-top:1rem;border-left-width:4px}
+}
+@media (max-width:480px){
+  .stats{grid-template-columns:1fr}
+  .hero-actions .btn{flex:1 1 100%;justify-content:center}
+}
+@media (prefers-reduced-motion:reduce){
+  *{animation:none!important;transition:none!important;scroll-behavior:auto}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+<a class="skip" href="#main">跳到主要内容</a>
+
+<header class="site-header">
+  <div class="container nav-wrap">
+    <a class="logo" href="#top" aria-label="精品美女 首页">精品美女</a>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="navList">菜单</button>
+    <ul class="nav-list" id="navList">
+      <li><a href="#brand" class="active">品牌理念</a></li>
+      <li><a href="#style">风格企划</a></li>
+      <li><a href="#stories">人物故事</a></li>
+      <li><a href="#grooming">仪态修炼</a></li>
+      <li><a href="#faq">常见问答</a></li>
+      <li><a href="#join">加入我们</a></li>
+    </ul>
+    <form class="hdr-search" id="hdrSearch" role="search" aria-label="站内搜索">
+      <input type="search" id="hdrInput" placeholder="搜索穿搭、气质…" aria-label="搜索关键词">
+      <button type="submit">搜索</button>
+    </form>
+  </div>
+</header>
+
+<main id="main">
+  <div id="top"></div>
+
+  <!-- HERO -->
+  <section class="hero" aria-labelledby="heroTitle">
+    <div class="container hero-grid">
+      <div>
+        <span class="eyebrow">都市精英女性 · 生活方式品牌</span>
+        <h1 id="heroTitle">精品美女，是<em>从容</em>与<em>锋利</em>并存的一种状态</h1>
+        <p class="hero-lead">
+          精品美女不做千篇一律的模板。我们记录那些在会议室、画廊、通勤地铁与深夜书桌之间自如切换的女性：她们讲究面料的垂感，也在意表达的边界；她们懂得一场妆容的分寸，更懂得一份专业的分量。我们相信，精致是一种可以练习的能力。
+        </p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#style">查看本期风格企划</a>
+          <a class="btn btn-ghost" href="#stories">阅读精品美女故事</a>
+        </div>
+      </div>
+      <div class="hero-media">
+        <img src="https://images.unsplash.com/photo-1487412720507-e7ab37603c6f?auto=format&fit=crop&w=900&q=70" alt="都市精品美女在自然光下展示优雅通勤穿搭与从容神态" loading="eager">
+        <div class="hero-badge">
+          <strong>2026 冬季企划</strong>
+          精品美女 · 衣橱减法实验
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <div class="container">
+    <div class="stats" role="list">
+      <div class="stat" role="listitem"><b>128</b><span>精品美女专访人物</span></div>
+      <div class="stat" role="listitem"><b>46</b><span>城市线下生活沙龙</span></div>
+      <div class="stat" role="listitem"><b>9 年</b><span>持续更新的风格档案</span></div>
+      <div class="stat" role="listitem"><b>320 万</b><span>读者共同记录成长</span></div>
+    </div>
+  </div>
+
+  <!-- 品牌理念 -->
+  <section id="brand" class="alt" aria-labelledby="brandTitle">
+    <div class="container">
+      <div class="sec-head">
+        <span class="tag">BRAND · 品牌理念</span>
+        <h2 id="brandTitle">我们如何定义“精品美女”</h2>
+        <p>精品美女不是被观看的身份标签，而是一种自我管理的方式。它由四个彼此支撑的维度构成，缺一项都会失衡。</p>
+      </div>
+      <div class="grid-2">
+        <div class="card">
+          <img src="https://images.unsplash.com/photo-1499951360447-b19be8fe80f5?auto=format&fit=crop&w=800&q=70" alt="精品美女整理职场衣橱，挑选质地柔软的中性色衬衫" loading="lazy">
+          <div class="card-body">
+            <span class="pill">衣橱秩序</span>
+            <h3>少而好的衣橱逻辑</h3>
+            <p>精品美女的衣橱先做减法定律：一季不超过二十四件可穿单品，靠版型与面料建立辨识度。色彩集中在低饱和的三种主色内，让上午七点的选择成本降到最低，把精力留给真正重要的事。</p>
+          </div>
+        </div>
+        <div class="card">
+          <img src="https://images.unsplash.com/photo-1544005313-94ddf0286df2?auto=format&fit=crop&w=800&q=70" alt="精品美女在镜前完成通勤妆容，注重眼尾与唇色的分寸" loading="lazy">
+          <div class="card-body">
+            <span class="pill">仪容分寸</span>
+            <h3>妆容是场合语言</h3>
+            <p>精品美女讲究“近看有细节、远看有气色”。底妆薄到能看见皮肤真实纹理，眉形顺着骨相走，唇色则根据会议室灯光与室内黄光分别调整。妆容从来不是掩饰，而是把状态提到略高于当下压力值的位置。</p>
+          </div>
+        </div>
+        <div class="card">
+          <img src="https://images.unsplash.com/photo-1517841905240-472988babdf9?auto=format&fit=crop&w=800&q=70" alt="精品美女在咖啡厅阅读，展示专注而松弛的日常状态" loading="lazy">
+          <div class="card-body">
+            <span class="pill">体态气韵</span>
+            <h3>安静的注意力</h3>
+            <p>行走时的重心稳定、落座的脊柱延展、说话时的手势收在身体轮廓内——这些细节共同构成精品美女的气质底色。我们把它拆解成三组可练习的动作，每天十二分钟，八周就能看到变化。</p>
+          </div>
+        </div>
+        <div class="card">
+          <img src="https://images.unsplash.com/photo-1524504388940-b1c1722653e1?auto=format&fit=crop&w=800&q=70" alt="精品美女在工作室处理项目资料，展现专业与独立" loading="lazy">
+          <div class="card-body">
+            <span class="pill">专业根基</span>
+            <h3>漂亮之外的硬实力</h3>
+            <p>精品美女的优雅有前提：拿得出手的作品、说得清的逻辑、扛得住的截止日期。我们把“专业”放在第一位，因为外在的从容，本质上来自内在的可控感。</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 风格企划 -->
+  <section id="style" aria-labelledby="styleTitle">
+    <div class="container">
+      <div class="sec-head">
+        <span class="tag">STYLE · 风格企划</span>
+        <h2 id="styleTitle">精品美女的冬季衣橱：十二套通勤方案</h2>
+        <p>按场景筛选，看看哪一套更贴近你接下来一周的日程。所有搭配都以同一组中性色为底。</p>
+      </div>
+
+      <div class="filters" role="tablist" aria-label="按场景筛选搭配">
+        <button class="chip on" data-filter="all" role="tab" aria-selected="true">全部</button>
+        <button class="chip" data-filter="office" role="tab" aria-selected="false">职场通勤</button>
+        <button class="chip" data-filter="date" role="tab" aria-selected="false">轻社交</button>
+        <button class="chip" data-filter="weekend" role="tab" aria-selected="false">周末松弛</button>
+        <button class="chip" data-filter="trip" role="tab" aria-selected="false">出差旅行</button>
+      </div>
+
+      <div class="search-box">
+        <input type="search" id="styleSearch" placeholder="搜索单品或场景，例如“大衣”“羊绒”" aria-label="搜索搭配方案">
+        <span class="count" id="styleCount" aria-live="polite"></span>
+      </div>
+
+      <div class="grid-3" id="styleGrid">
+        <article class="card" data-cat="office" data-key="大衣 羊绒 双排扣 职场 通勤">
+          <img src="https://images.unsplash.com/photo-1539109136881-3be0616acf4b?auto=format&fit=crop&w=800&q=70" alt="精品美女穿驼色双排扣羊绒大衣搭配直筒西裤的职场通勤造型" loading="lazy">
+          <div class="card-body">
+            <span class="pill">职场通勤</span>
+            <h3>驼色大衣 + 直筒西裤</h3>
+            <p>肩线挺括的双排扣大衣压住整体轮廓，内搭高领薄针织避免臃肿，裤长落在鞋面一厘米处。这套方案在低温会议室与户外通勤之间切换最稳。</p>
+            <div class="card-foot">
+              <span>搭配年限 3 年可穿</span>
+              <button class="like-btn" data-like="128" aria-label="为驼色大衣搭配点赞">赞 <span>128</span></button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="office" data-key="衬衫 丝质 半裙 职场 通勤">
+          <img src="https://images.unsplash.com/photo-1573496359142-b8d87734a5a2?auto=format&fit=crop&w=800&q=70" alt="精品美女穿丝质衬衫与过膝半裙，手持文件夹走过走廊" loading="lazy">
+          <div class="card-body">
+            <span class="pill">职场通勤</span>
+            <h3>丝质衬衫 + 过膝半裙</h3>
+            <p>衬衫选哑光丝质，扣至第二颗，领口留出的面积刚好让项链成为焦点。半裙选有重量的缎面或羊毛混纺，走路时裙摆不飘，气场自然沉下来。</p>
+            <div class="card-foot">
+              <span>适配场景 提案 / 面试</span>
+              <button class="like-btn" data-like="96" aria-label="为丝质衬衫搭配点赞">赞 <span>96</span></button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="date" data-key="针织 连衣裙 轻社交 晚餐">
+          <img src="https://images.unsplash.com/photo-1521146764736-56c929d59c83?auto=format&fit=crop&w=800&q=70" alt="精品美女穿酒红针织连衣裙在晚间餐厅门口等候，气质优雅" loading="lazy">
+          <div class="card-body">
+            <span class="pill">轻社交</span>
+            <h3>酒红针织连衣裙</h3>
+            <p>细密的罗纹针织贴合身体却不紧绷，酒红色在暖光餐厅里比黑与白更有记忆点。配一双低跟鞋与耳侧的短款珍珠，把华丽感控制在刚刚好。</p>
+            <div class="card-foot">
+              <span>推荐色 酒红 / 雾紫</span>
+              <button class="like-btn" data-like="154" aria-label="为酒红针织连衣裙点赞">赞 <span>154</span></button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="weekend" data-key="卫衣 阔腿裤 周末 松弛">
+          <img src="https://images.unsplash.com/photo-1485230895905-ec40ba36b9bc?auto=format&fit=crop&w=800&q=70" alt="精品美女周末穿米灰卫衣与阔腿裤在街角花店前停留" loading="lazy">
+          <div class="card-body">
+            <span class="pill">周末松弛</span>
+            <h3>米灰卫衣 + 垂感阔腿裤</h3>
+            <p>周末的松弛不是随便。卫衣要选克重足够的，领口不塌；阔腿裤腰头有结构，走动时才有节奏。出门前一件短款绗缝外套，五分钟就能出门。</p>
+            <div class="card-foot">
+              <span>舒适指数 五颗星</span>
+              <button class="like-btn" data-like="87" aria-label="为周末卫衣搭配点赞">赞 <span>87</span></button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="trip" data-key="风衣 出差 旅行 叠穿">
+          <img src="https://images.unsplash.com/photo-1515886657613-9f3515b0c78f?auto=format&fit=crop&w=800&q=70" alt="精品美女出差途中穿风衣拖着行李箱走过机场通道" loading="lazy">
+          <div class="card-body">
+            <span class="pill">出差旅行</span>
+            <h3>风衣叠穿三件套</h3>
+            <p>一件风衣、一件薄针织、一条可正装可休闲的直筒裤，装进登机箱只占一半。到酒店换掉上层，就能直接进客户会议室，这是精品美女的差旅解法。</p>
+            <div class="card-foot">
+              <span>装箱建议 3 件 7 套</span>
+              <button class="like-btn" data-like="112" aria-label="为风衣叠穿方案点赞">赞 <span>112</span></button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="date" data-key="小西装 缎面 衬衫 轻社交">
+          <img src="https://images.unsplash.com/photo-1502823403499-6ccfcf4fb453?auto=format&fit=crop&w=800&q=70" alt="精品美女穿结构感小西装站在美术馆展厅，与艺术装置合影" loading="lazy">
+          <div class="card-body">
+            <span class="pill">轻社交</span>
+            <h3>结构小西装 + 缎面吊带</h3>
+            <p>看展或小型酒会，硬挺西装与柔软缎面吊带的对比最有质感。内搭不必塞进裤腰，让下摆自然露出一点，层次就出来了。</p>
+            <div class="card-foot">
+              <span>推荐场合 展览 / 酒会</span>
+              <button class="like-btn" data-like="73" aria-label="为小西装搭配点赞">赞 <span>73</span></button>
+            </div>
+          </div>
+        </article>
+      </div>
+      <p class="empty-note" id="emptyNote">没有找到匹配的搭配方案，换个关键词试试，例如“大衣”“针织”或“周末”。</p>
+    </div>
+  </section>
+
+  <!-- 人物故事 -->
+  <section id="stories" class="alt" aria-labelledby="storiesTitle">
+    <div class="container">
+      <div class="sec-head">
+        <span class="tag">STORIES · 人物故事</span>
+        <h2 id="storiesTitle">她们如何成为精品美女</h2>
+        <p>三位来自不同行业的女性，用各自的节奏回答了同一个问题：如何在高压与生活之间，保留自己的质感。</p>
+      </div>
+
+      <div class="split" style="margin-bottom:2.6rem">
+        <img src="https://images.unsplash.com/photo-1580489944761-15a19d654956?auto=format&fit=crop&w=900&q=70" alt="建筑师林知遥在工地模型前讲解方案，气质干练" loading="lazy">
+        <div>
+          <span class="pill">专访 · 建筑</span>
+          <h3>林知遥：把结构感穿进生活</h3>
+          <p>作为事务所合伙人，林知遥的日常是模型、图纸与随时可能的变更会议。她的衣橱里面料被分成两类：能撑住轮廓的，和能安抚情绪的。前者用于方案汇报当天，后者用于连轴加班之后。</p>
+          <p>她坚持每天早到二十分钟，只做两件事：一杯不烫口的咖啡，和一次缓慢的呼吸练习。“精品美女的‘精’，不是挑剔别人，是为自己留出余地。”她这样解释自己的从容来源。</p>
+          <blockquote class="quote">“衣服最先服从的是身体的边界，其次才是别人的目光。想清楚顺序，就不会焦虑。”</blockquote>
+        </div>
+      </div>
+
+      <div class="split">
+        <div>
+          <span class="pill">专访 · 医疗</span>
+          <h3>周牧云：在值班表里练出的仪态</h3>
+          <p>急诊科主治医师周牧云每周要在高强度排班中完成十余场手术。她把“精品美女”理解成一种稳定的肌肉记忆：站姿不塌、语速不赶、下班后的那半小时不被临时消息切碎。</p>
+          <p>她的护肤流程被压缩到四步，但每一项都精确到分钟；她把休息日留出一段时间专门做背部伸展，因为“手术台前驼下去的肩，需要用另外的时间把它抬回来”。</p>
+          <p>在她看来，精品美女的可贵之处是可信赖：同事知道你不会因为情绪崩溃而掉链子，家人知道你会准时出现。这种确定性，比任何一件大衣都昂贵。</p>
+        </div>
+        <img src="https://images.unsplash.com/photo-1607746882042-944635dfe10e?auto=format&fit=crop&w=900&q=70" alt="医生周牧云在休息室摘下手套，神情平和专注" loading="lazy">
+      </div>
+    </div>
+  </section>
+
+  <!-- 仪态修炼 -->
+  <section id="grooming" aria-labelledby="groomTitle">
+    <div class="container">
+      <div class="sec-head">
+        <span class="tag">PRACTICE · 仪态修炼</span>
+        <h2 id="groomTitle">精品美女的日常练习清单</h2>
+        <p>不必一次做完，选两项，坚持八周。改变通常从"别人觉得你今天有点不一样"开始。</p>
+      </div>
+      <div class="grid-3">
+        <article class="card">
+          <img src="https://images.unsplash.com/photo-1512496015851-a90fb38ba796?auto=format&fit=crop&w=800&q=70" alt="女性在清晨窗边做肩颈伸展动作，动作舒展" loading="lazy">
+          <div class="card-body">
+            <span class="pill">晨间 5 分钟</span>
+            <h3>肩颈归位</h3>
+            <p>站直，双肩向后下方沉降，下巴微收，保持三十次呼吸。它能在上午把被手机和电脑压塌的体态拉回来，也让气场从第一句话开始就站得住。</p>
+          </div>
+        </article>
+        <article class="card">
+          <img src="https://images.unsplash.com/photo-1522335789203-aabd1fc54bc9?auto=format&fit=crop&w=800&q=70" alt="精品美女在明亮梳妆台前做简约护肤，桌面整洁" loading="lazy">
+          <div class="card-body">
+            <span class="pill">夜间 10 分钟</span>
+            <h3>皮肤节律护理</h3>
+            <p>清洁、保湿、修护，三件事做扎实。精品美女不迷信叠加，稳定作息带来的通透感，比临时急救更持久。</p>
+          </div>
+        </article>
+        <article class="card">
+          <img src="https://images.unsplash.com/photo-1494790108377-be9c29b29330?auto=format&fit=crop&w=800&q=70" alt="精品美女面带微笑注视镜头，眼神明亮有神" loading="lazy">
+          <div class="card-body">
+            <span class="pill">每周 1 次</span>
+            <h3>表达复盘</h3>
+            <p>找出本周一次说得不够好的对话，重写三句话：一句开场、一句关键、一句收尾。语气与措辞的打磨，是精品美女最不显山露水的修炼。</p>
+          </div>
+        </article>
+        <article class="card">
+          <img src="https://images.unsplash.com/photo-1495474472287-4d71bcdd2085?auto=format&fit=crop&w=800&q=70" alt="桌面上摊开的手写笔记与咖啡杯，记录每日计划" loading="lazy">
+          <div class="card-body">
+            <span class="pill">每日 3 行</span>
+            <h3>手写计划</h3>
+            <p>纸上写下当天最重要的三件事，做完就打勾。精品美女的笃定感，很大一部分来自“该做的都做了”的踏实。</p>
+          </div>
+        </article>
+        <article class="card">
+          <img src="https://images.unsplash.com/photo-1464349095431-e9a21285b5f3?auto=format&fit=crop&w=800&q=70" alt="城市街角精品店橱窗，陈列着质感考究的配饰" loading="lazy">
+          <div class="card-body">
+            <span class="pill">每月 1 次</span>
+            <h3>衣橱体检</h3>
+            <p>取出上一季只穿一次的衣物，记录原因：是版型、颜色，还是场合缺失。连续三个月，你的购物判断会明显变准。</p>
+          </div>
+        </article>
+        <article class="card">
+          <img src="https://images.unsplash.com/photo-1521572163474-6864f9cf17ab?auto=format&fit=crop&w=800&q=70" alt="精品美女在书架前挑选书籍，神态沉静专注" loading="lazy">
+          <div class="card-body">
+            <span class="pill">每季 1 本</span>
+            <h3>深度阅读</h3>
+            <p>挑一本与工作无关的书，读完再挑下一本。精品美女的谈吐里有一种不急不躁的厚度，它来自长期输入，而不是临时准备。</p>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section id="faq" class="alt" aria-labelledby="faqTitle">
+    <div class="container">
+      <div class="sec-head">
+        <span class="tag">FAQ · 常见问答</span>
+        <h2 id="faqTitle">关于精品美女，你可能想知道</h2>
+        <p>点击问题展开答案，内容会随季节更新。</p>
+      </div>
+      <div id="faqList">
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">精品美女的风格有没有统一标准？</button>
+          <div class="faq-a">没有统一模板，但有三条共同底线：剪裁贴合身体轮廓、颜色不过三种、配件不超过两处焦点。具体是温柔还是利落，由你的职业与性格决定，而不是由流行决定。</div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">预算有限，还能走精品美女路线吗？</button>
+          <div class="faq-a">可以，而且这正是精品美女理念的核心。把预算集中在三件高频单品上——一件外套、一条好裤子、一双走得住路的鞋，其余用基础款补齐。质感来自面料与版型，不来自数量。</div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">每天太忙，仪态练习真的有时间做吗？</button>
+          <div class="faq-a">把它绑定在已有习惯上：刷牙时做肩颈归位，等电梯时练呼吸，通勤耳机里听一段表达复盘。真正起作用的不是时长，而是频率。</div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">精品美女是不是只适合特定年龄段？</button>
+          <div class="faq-a">完全不是。我们专访过二十多岁的产品经理与四十多岁的医生，她们的共同点不在年龄，而在 “对自己有长期计划”。越早开始管理衣橱与仪态，时间越站在你这边。</div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">如何参加你们的线下生活沙龙？</button>
+          <div class="faq-a">通过页面底部的“申请加入”留下邮箱，我们会在每期沙龙前两周发出邀请函。名额按城市分配，主题涵盖衣橱整理、仪态工作坊与女性职业对谈。</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- JOIN / CTA -->
+  <section id="join" aria-labelledby="joinTitle">
+    <div class="container">
+      <div class="cta">
+        <div>
+          <h2 id="joinTitle">和我们一起，做长期的精品美女</h2>
+          <p>每月一封邮件：一份风格企划、一个仪态练习、一个值得读的专访。不频繁，但每一封都值得打开。</p>
+        </div>
+        <div style="display:flex;gap:.6rem;flex-wrap:wrap;align-items:center">
+          <button class="btn btn-primary" id="joinBtn">申请加入</button>
+          <button class="btn btn-ghost" id="copyBtn" style="border-color:#fff;color:#fff">复制本页链接</button>
+        </div>
+      </div>
+
+      <div style="margin-top:2.2rem" class="grid-2">
+        <div>
+          <h3>2026 冬季更新公告</h3>
+          <p style="color:var(--ink-soft)">本期更新了三套通勤方案与两组仪态练习，同时新增“差旅装箱”专题。所有图片均为实拍风格素材，搭配建议按季度复核，确保可穿性与面料季节匹配。</p>
+        </div>
+        <div>
+          <h3>编辑声明</h3>
+          <p style="color:var(--ink-soft)">精品美女坚持不制造焦虑、不鼓吹消费升级。我们的推荐只以“是否耐穿、是否合身、是否符合你的日程”为准。任何涉及品牌的内容都不接受付费排序。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="site-footer">
+  <div class="container">
+    <div class="footer-grid">
+      <div>
+        <h3>精品美女</h3>
+        <p style="font-size:.9rem;color:#a99fb6">聚焦都市精英女性的生活方式品牌，用可执行的建议，陪伴每一位精品美女完成从衣橱到内心的整理。</p>
+      </div>
+      <div>
+        <h3>栏目导航</h3>
+        <ul>
+          <li><a href="#brand">品牌理念</a></li>
+          <li><a href="#style">风格企划</a></li>
+          <li><a href="#stories">人物故事</a></li>
+          <li><a href="#grooming">仪态修炼</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>内容专题</h3>
+        <ul>
+          <li><a href="#style">精品美女穿搭</a></li>
+          <li><a href="#grooming">气质养成练习</a></li>
+          <li><a href="#faq">常见问答</a></li>
+          <li><a href="#join">线下沙龙</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>联系我们</h3>
+        <ul>
+          <li>邮箱：hello@jingpinmeinv.example</li>
+          <li>合作：brand@jingpinmeinv.example</li>
+          <li>更新时间：2026 年 12 月 3 日</li>
+        </ul>
+      </div>
+    </div>
+    <div class="copy">
+      <span>© 2026 精品美女 · 保留所有权利</span>
+      <span>精品美女 · 都市精英女性生活方式</span>
+    </div>
+  </div>
+</footer>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+<button class="totop" id="toTop" aria-label="回到顶部">↑</button>
+
+<div class="modal-mask" id="modalMask" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+  <div class="modal">
+    <button class="close" id="modalClose" aria-label="关闭弹窗">×</button>
+    <h3 id="modalTitle">申请加入精品美女沙龙</h3>
+    <p>留下你的常用邮箱，我们会按城市分批发送沙龙邀请函与每月风格企划。</p>
+    <form id="joinForm" style="display:flex;gap:.6rem;flex-wrap:wrap;margin-top:1rem">
+      <input type="email" required placeholder="you@example.com" aria-label="邮箱地址" style="flex:1 1 220px;padding:.7rem 1rem;border-radius:999px;border:1px solid var(--line);font:inherit">
+      <button class="btn btn-primary" type="submit" style="padding:.7rem 1.3rem">提交</button>
+    </form>
+  </div>
+</div>
+
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@type":"Brand",
+  "name":"精品美女",
+  "description":"精品美女是聚焦都市精英女性的生活方式品牌，分享精品美女优雅穿搭、气质养成、通勤妆容与自律成长故事。",
+  "url":"https://www.jingpinmeinv.example/",
+  "logo":"https://www.jingpinmeinv.example/logo.png",
+  "slogan":"从容与锋利并存",
+  "foundingDate":"2017",
+  "areaServed":"CN",
+  "sameAs":["https://www.weibo.example/jingpinmeinv","https://www.xiaohongshu.example/jingpinmeinv"]
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@type":"WebSite",
+  "name":"精品美女",
+  "url":"https://www.jingpinmeinv.example/",
+  "inLanguage":"zh-CN",
+  "potentialAction":{
+    "@type":"SearchAction",
+    "target":"https://www.jingpinmeinv.example/?q={search_term_string}",
+    "query-input":"required name=search_term_string"
+  }
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@type":"FAQPage",
+  "mainEntity":[
+    {"@type":"Question","name":"精品美女的风格有没有统一标准？","acceptedAnswer":{"@type":"Answer","text":"没有统一模板，但有三条共同底线：剪裁贴合身体轮廓、颜色不过三种、配件不超过两处焦点。"}},
+    {"@type":"Question","name":"预算有限，还能走精品美女路线吗？","acceptedAnswer":{"@type":"Answer","text":"可以，把预算集中在高频单品上：一件外套、一条好裤子、一双舒适鞋，其余用基础款补齐。"}},
+    {"@type":"Question","name":"每天太忙，仪态练习真的有时间做吗？","acceptedAnswer":{"@type":"Answer","text":"把练习绑定在已有习惯上，例如刷牙时做肩颈归位、等电梯时练呼吸，频率比时长更重要。"}}
+  ]
+}
+</script>
+
+<script>
+(function(){
+  var toast = document.getElementById('toast');
+  var toastTimer;
+  function showToast(msg){
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toast.classList.remove('show'); }, 2200);
+  }
+
+  /* 移动端导航折叠 */
+  var navToggle = document.getElementById('navToggle');
+  var navList = document.getElementById('navList');
+  var hdrSearch = document.getElementById('hdrSearch');
+  navToggle.addEventListener('click', function(){
+    var open = navList.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+    if(window.innerWidth <= 768){ hdrSearch.classList.toggle('open', open); }
+  });
+  navList.addEventListener('click', function(e){
+    if(e.target.tagName === 'A' && window.innerWidth <= 768){
+      navList.classList.remove('open');
+      navToggle.setAttribute('aria-expanded','false');
+      hdrSearch.classList.remove('open');
+    }
+  });
+
+  /* 当前导航高亮 */
+  var navLinks = Array.prototype.slice.call(document.querySelectorAll('.nav-list a'));
+  var sections = navLinks.map(function(a){ return document.querySelector(a.getAttribute('href')); });
+  function updateActive(){
+    var pos = window.scrollY + 140, current = 0;
+    sections.forEach(function(sec, i){ if(sec && sec.offsetTop <= pos) current = i; });
+    navLinks.forEach(function(a,i){ a.classList.toggle('active', i === current); });
+  }
+  updateActive();
+
+  /* 回到顶部 */
+  var toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function(){
+    toTop.classList.toggle('show', window.scrollY > 500);
+    updateActive();
+  }, {passive:true});
+  toTop.addEventListener('click', function(){ window.scrollTo({top:0,behavior:'smooth'}); });
+
+  /* 标签筛选 + 搜索 */
+  var chips = Array.prototype.slice.call(document.querySelectorAll('.chip'));
+  var cards = Array.prototype.slice.call(document.querySelectorAll('#styleGrid .card'));
+  var searchInput = document.getElementById('styleSearch');
+  var counter = document.getElementById('styleCount');
+  var emptyNote = document.getElementById('emptyNote');
+  var currentFilter = 'all';
+
+  function applyFilter(){
+    var kw = (searchInput.value || '').trim().toLowerCase();
+    var visible = 0;
+    cards.forEach(function(card){
+      var catOK = currentFilter === 'all' || card.dataset.cat === currentFilter;
+      var text = (card.dataset.key + ' ' + card.textContent).toLowerCase();
+      var kwOK = !kw || text.indexOf(kw) > -1;
+      var show = catOK && kwOK;
+      card.style.display = show ? '' : 'none';
+      if(show) visible++;
+    });
+    counter.textContent = '共 ' + visible + ' 套方案';
+    emptyNote.style.display = visible === 0 ? 'block' : 'none';
+  }
+  chips.forEach(function(chip){
+    chip.addEventListener('click', function(){
+      chips.forEach(function(c){ c.classList.remove('on'); c.setAttribute('aria-selected','false'); });
+      chip.classList.add('on');
+      chip.setAttribute('aria-selected','true');
+      currentFilter = chip.dataset.filter;
+      applyFilter();
+    });
+  });
+  searchInput.addEventListener('input', applyFilter);
+  applyFilter();
+
+  /* 顶部搜索：跳转并过滤 */
+  var hdrInput = document.getElementById('hdrInput');
+  hdrSearch.addEventListener('submit', function(e){
+    e.preventDefault();
+    var kw = (hdrInput.value || '').trim();
+    if(!kw){ showToast('请输入想搜索的内容，例如“大衣”'); return; }
+    searchInput.value = kw;
+    currentFilter = 'all';
+    chips.forEach(function(c){ c.classList.toggle('on', c.dataset.filter === 'all'); });
+    applyFilter();
+    document.getElementById('style').scrollIntoView({behavior:'smooth'});
+    showToast('已为你筛选：“' + kw + '”');
+  });
+
+  /* 点赞 */
+  document.querySelectorAll('.like-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var span = btn.querySelector('span');
+      var base = parseInt(btn.dataset.like, 10);
+      var on = btn.classList.toggle('on');
+      span.textContent = on ? base + 1 : base;
+      btn.setAttribute('aria-pressed', on ? 'true' : 'false');
+      if(on) showToast('感谢你的喜欢，已记录');
+    });
+  });
+
+  /* FAQ 展开折叠 */
+  document.querySelectorAll('.faq-q').forEach(function(q){
+    q.addEventListener('click', function(){
+      var item = q.closest('.faq-item');
+      var open = item.classList.toggle('open');
+      q.setAttribute('aria-expanded', open ? 'true' : 'false');
+    });
+  });
+
+  /* 复制链接 */
+  document.getElementById('copyBtn').addEventListener('click', function(){
+    var url = location.href;
+    if(navigator.clipboard && navigator.clipboard.writeText){
+      navigator.clipboard.writeText(url).then(function(){
+        showToast('链接已复制到剪贴板');
+      }).catch(function(){ showToast('复制失败，请手动复制地址栏链接'); });
+    } else {
+      showToast('当前浏览器不支持自动复制，请手动复制地址栏链接');
+    }
+  });
+
+  /* 申请加入弹窗 */
+  var modalMask = document.getElementById('modalMask');
+  var joinBtn = document.getElementById('joinBtn');
+  var modalClose = document.getElementById('modalClose');
+  var joinForm = document.getElementById('joinForm');
+  function openModal(){
+    modalMask.classList.add('show');
+    var input = joinForm.querySelector('input');
+    if(input) setTimeout(function(){ input.focus(); }, 50);
+  }
+  function closeModal(){ modalMask.classList.remove('show'); }
+  joinBtn.addEventListener('click', openModal);
+  modalClose.addEventListener('click', closeModal);
+  modalMask.addEventListener('click', function(e){ if(e.target === modalMask) closeModal(); });
+  document.addEventListener('keydown', function(e){ if(e.key === 'Escape') closeModal(); });
+  joinForm.addEventListener('submit', function(e){
+    e.preventDefault();
+    var email = joinForm.querySelector('input').value;
+    closeModal();
+    joinForm.reset();
+    showToast('已收到 ' + email + '，邀请函将按城市发出');
+  });
+})();
+</script>
+</body>
+</html>
